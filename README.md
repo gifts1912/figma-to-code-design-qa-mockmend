@@ -1,6 +1,6 @@
 # Figma to Code & Design QA · MockMend
 
-Figma to code & design QA for DeepSeek Harness: turn a Figma design to code, run a UI review that compares the running page with the design, and fix the differences until the page matches. The comparison runs on your computer.
+Figma to code & design QA for DeepSeek Harness, VS Code and Cursor: turn a Figma design to code, run a UI review that compares the running page with the design, and fix the differences until the page matches. The comparison runs on your computer.
 
 ![Design and page side by side, with every difference listed](packages/harness/screenshots/02-compare-en.png)
 
@@ -22,6 +22,20 @@ dsh plugin --profile web add dsh-figma-to-code-design-qa-mockmend
 
 Desktop app: replace `web` with `desktop`, or search for `Figma to Code` in the plugin market.
 
+### VS Code
+
+Install [MockMend](https://marketplace.visualstudio.com/items?itemName=inkmap.mockmend-vscode) from the Extensions view (search for `MockMend`). The page opens from the status bar, and the tools are ready in agent mode.
+
+### Cursor
+
+Search for `MockMend` in the Extensions view, or register it from a terminal:
+
+```bash
+npx -y figma-to-code-design-qa-mockmend-mcp@latest install --hosts cursor
+```
+
+VS Code and Cursor need Node.js 24 or newer on the computer.
+
 ## 设计稿还原度检查与Figma转代码 · MockMend
 
 把设计稿做成页面，再逐处比对、改到一致。重点在后半段：页面写完以后，哪里差几像素、哪个颜色不对，不用再拿眼睛量。
@@ -37,7 +51,7 @@ Desktop app: replace `web` with `desktop`, or search for `Figma to Code` in the 
 
 ## Example
 
-In the Harness chat:
+In the chat:
 
 ```text
 Build this design as a page and compare it: https://www.figma.com/design/<file>?node-id=1-2

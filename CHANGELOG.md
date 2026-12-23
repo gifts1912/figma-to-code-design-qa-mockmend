@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 (2026-12-23)
+
+- VS Code extension, also for Cursor: the comparison page in a panel, and the MockMend tools in the editor's agent.
+- Fixes from the page can use the editor's own model.
+- npm package for Cursor and other hosts that take MCP servers.
+
 ## 0.1.0 (2026-12-23)
 
 - First version, for DeepSeek Harness.

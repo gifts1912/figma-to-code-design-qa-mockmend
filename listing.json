@@ -89,5 +89,5 @@
     "harness": "dsh-figma-to-code-design-qa-mockmend",
     "mcp": "figma-to-code-design-qa-mockmend-mcp"
   },
-  "githubDescription": "DeepSeek Harness plugin: Figma to code & design QA. Turn a Figma design to code, compare the running page with the design, fix spacing, size, color and font differences. 设计稿还原度检查与Figma转代码：设计稿转代码、UI走查、设计走查、切图，支持Vue、React、小程序、iOS、安卓。"
+  "githubDescription": "DeepSeek Harness, VS Code and Cursor plugin: Figma to code & design QA. Turn a Figma design to code, compare the running page with the design, fix spacing, size, color and font differences. 设计稿还原度检查与Figma转代码：设计稿转代码、UI走查、设计走查、切图，支持Vue、React、小程序、iOS、安卓。"
 }
