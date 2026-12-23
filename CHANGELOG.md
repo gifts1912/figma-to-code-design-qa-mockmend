@@ -1,0 +1,10 @@
+# Changelog
+
+## 0.1.0 (2026-12-23)
+
+- First version, for DeepSeek Harness.
+- Read a Figma frame by link or an exported PNG. The design is saved on this computer and is not read again for later comparisons.
+- Compare the running page with the design: size, spacing, color, font, text, corner radius, shadow, missing and extra elements, listed as design value → page value.
+- Fix one or all differences with the model you use in Harness, checked by opening the page again. A round that makes things worse is undone.
+- Screenshots of iOS, Android, HarmonyOS, Flutter and mini program pages can be compared too, with estimated values.
+- Side by side, overlay, slider and heat map views, and an offline HTML report.

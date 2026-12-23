@@ -1,0 +1,93 @@
+{
+  "name": "mockmend",
+  "displayName": "Figma to Code & Design QA · MockMend",
+  "displayNameShort": "Figma to Code · MockMend",
+  "displayNameZh": "设计稿还原度检查与Figma转代码 · MockMend",
+  "displayNameMiniZh": "设计稿还原·MockMend",
+  "description": "Figma to code & design QA: turn a Figma design to code, run a UI review that compares the page with the design, and fix differences in spacing, size, color and font. Pixel perfect check for Vue, React, HTML and mobile, on your computer.",
+  "descriptionZh": "设计稿还原度检查与Figma转代码：设计稿转代码、设计图转代码、切图，支持Vue、React、小程序、iOS、安卓；再做UI走查和设计走查，逐处比对间距、颜色、字号，修正UI还原差异并导出报告，在本机比对。",
+  "capabilities": [
+    "Read one frame from Figma, or a design image, and keep it on this computer",
+    "Compare the running page with the design and list design value → actual value",
+    "Fix one or all differences, measure the page again and undo a bad round",
+    "View side by side, overlaid, with a slider or as differences only",
+    "Compare mini program and mobile app screenshots with the design",
+    "Compare several pages and widths and export an offline HTML report"
+  ],
+  "capabilitiesZh": [
+    "读取 Figma 的一个画板或设计稿图片，保存在本机",
+    "打开正在运行的页面和设计稿比对，列出“设计值 → 实际值”",
+    "单条或全部修正，重新核对，改差了可以撤销",
+    "并排、叠加、滑动、只看差异四种查看方式",
+    "小程序和手机应用用截图和设计稿比对",
+    "多页面、多宽度比对，导出离线网页报告"
+  ],
+  "keywords": [
+    "figma to code",
+    "design qa",
+    "design to code",
+    "pixel perfect",
+    "ui review",
+    "visual regression",
+    "figma",
+    "screenshot to code",
+    "design handoff",
+    "visual diff",
+    "figma mcp",
+    "设计稿还原",
+    "设计稿还原度",
+    "Figma转代码",
+    "设计稿转代码",
+    "设计图转代码",
+    "UI走查",
+    "设计走查",
+    "UI还原",
+    "切图",
+    "前端还原度",
+    "vue",
+    "react",
+    "小程序",
+    "mcp",
+    "mockmend"
+  ],
+  "coreTerms": [
+    "figma to code",
+    "design qa",
+    "figma"
+  ],
+  "githubTopics": [
+    "figma-to-code",
+    "design-qa",
+    "figma",
+    "design-to-code",
+    "pixel-perfect",
+    "ui-review",
+    "visual-regression",
+    "visual-diff",
+    "design-handoff",
+    "frontend",
+    "vue",
+    "react",
+    "html-css",
+    "mini-program",
+    "swiftui",
+    "flutter",
+    "mcp-server",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mockmend"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/mockmend.html",
+  "repository": "https://github.com/gifts1912/figma-to-code-design-qa-mockmend",
+  "category": "development",
+  "packageNames": {
+    "harness": "dsh-figma-to-code-design-qa-mockmend",
+    "mcp": "figma-to-code-design-qa-mockmend-mcp"
+  },
+  "githubDescription": "DeepSeek Harness plugin: Figma to code & design QA. Turn a Figma design to code, compare the running page with the design, fix spacing, size, color and font differences. 设计稿还原度检查与Figma转代码：设计稿转代码、UI走查、设计走查、切图，支持Vue、React、小程序、iOS、安卓。"
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "mockmend",
+  "displayName": "Figma to Code & Design QA · MockMend",
+  "version": "0.1.0",
+  "description": "Figma to code & design QA: turn a Figma design to code, run a UI review that compares the page with the design, and fix differences in spacing, size, color and font. Pixel perfect check for Vue, React, HTML and mobile, on your computer.",
+  "suggestedPrompts": [
+    "Use MockMend in the current workspace",
+    "Run MockMend on this project and open the interactive view"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/mockmend.html",
+  "repository": "https://github.com/gifts1912/figma-to-code-design-qa-mockmend",
+  "license": "UNLICENSED",
+  "keywords": [
+    "figma to code",
+    "design qa",
+    "design to code",
+    "pixel perfect",
+    "ui review",
+    "visual regression",
+    "figma",
+    "screenshot to code",
+    "design handoff",
+    "visual diff",
+    "figma mcp",
+    "设计稿还原",
+    "设计稿还原度",
+    "figma转代码",
+    "设计稿转代码",
+    "设计图转代码",
+    "ui走查",
+    "设计走查",
+    "ui还原",
+    "切图",
+    "前端还原度",
+    "vue",
+    "react",
+    "小程序",
+    "mcp",
+    "mockmend"
+  ]
+}

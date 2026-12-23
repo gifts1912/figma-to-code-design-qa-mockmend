@@ -1,0 +1,79 @@
+{
+  "name": "dsh-figma-to-code-design-qa-mockmend",
+  "version": "0.1.0",
+  "description": "Figma to code & design QA: turn a Figma design to code, run a UI review that compares the page with the design, and fix differences in spacing, size, color and font. Pixel perfect check for Vue, React, HTML and mobile, on your computer.",
+  "homepage": "https://zhiyuanv.com/mockmend.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/figma-to-code-design-qa-mockmend.git",
+    "directory": "packages/harness"
+  },
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "figma to code",
+    "design qa",
+    "design to code",
+    "pixel perfect",
+    "ui review",
+    "visual regression",
+    "figma",
+    "screenshot to code",
+    "design handoff",
+    "visual diff",
+    "figma mcp",
+    "设计稿还原",
+    "设计稿还原度",
+    "Figma转代码",
+    "设计稿转代码",
+    "设计图转代码",
+    "UI走查",
+    "设计走查",
+    "UI还原",
+    "切图",
+    "前端还原度",
+    "vue",
+    "react",
+    "小程序",
+    "mcp",
+    "mockmend"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "bin",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
