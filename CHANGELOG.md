@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.4 (2026-12-24)
+
+- One press of Fix all goes further: when a few differences are left after the first edits, MockMend asks your model once more in the same round. Undo still takes back the whole round.
+- A changed line of text inside a card no longer hides a wrong space between the cards, and is listed as one text difference instead of one missing and one extra.
+- Differences that appeared during an undone round are no longer counted as fixed.
+
 ## 0.1.3 (2026-12-24)
 
 - Read a MasterGo frame by link, with your own MasterGo access token. It needs an editor or developer seat on a MasterGo team plan, and the file has to be in a team project.

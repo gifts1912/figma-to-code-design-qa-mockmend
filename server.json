@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/mockmend",
   "title": "Figma to Code & Design QA · MockMend",
   "description": "Figma or MasterGo to code, plus design QA: compare the page with the design and fix differences.",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "websiteUrl": "https://zhiyuanv.com/mockmend.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "figma-to-code-design-qa-mockmend-mcp",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "transport": {
         "type": "stdio"
       },
