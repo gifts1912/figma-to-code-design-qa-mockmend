@@ -1,12 +1,12 @@
 # Figma to Code & Design QA · MockMend
 
-Figma to code & design QA for DeepSeek Harness, VS Code, Cursor, Claude Code, Codex and Google Antigravity: turn a Figma design to code, run a UI review that compares the running page with the design, and fix the differences until the page matches. The comparison runs on your computer.
+Figma to code & design QA for DeepSeek Harness, VS Code, Cursor, Claude Code, Codex and Google Antigravity: turn a Figma or MasterGo design to code, run a UI review that compares the running page with the design, and fix the differences until the page matches. The comparison runs on your computer.
 
 ![Design and page side by side, with every difference listed](packages/harness/screenshots/02-compare-en.png)
 
 ## Features
 
-- Read a Figma frame from its link, or use an exported PNG. The design is saved on your computer, so comparing again costs no Figma reads
+- Read a Figma or MasterGo frame from its link, or use an exported PNG. The design is saved on your computer, so comparing again costs no Figma reads
 - Your own model writes the page in the language of your project: Vue, React, HTML, uni-app, Taro, WeChat mini program, SwiftUI, UIKit, Jetpack Compose, Android XML, ArkTS, Flutter, React Native
 - Open the running page and list each difference as design value → page value: size, spacing, color, font, text, corner radius, shadow, missing and extra elements
 - Fix one difference or all of them, then open the page again and check. A round that makes things worse is undone automatically
@@ -69,7 +69,7 @@ Everything except DeepSeek Harness needs Node.js 24 or newer on the computer.
 
 ## 怎么用
 
-1. **写页面**：在对话里说“按这个设计稿写页面”，附上 Figma 画板链接或导出的 PNG。代码由你正在用的模型写，沿用项目已有的语言和组件。
+1. **写页面**：在对话里说“按这个设计稿写页面”，附上 Figma 或 MasterGo 画板链接或导出的 PNG。代码由你正在用的模型写，沿用项目已有的语言和组件。
 2. **比对**：MockMend 打开正在运行的页面，按“设计值 → 实际值”列出差异，分严重、中等、轻微。
 3. **修正**：修正一条或全部，改完重新打开页面核对；差异变多就自动退回，最多 3 轮。
 4. **交付**：导出一个离线网页报告，发给设计师或客户。
@@ -84,7 +84,7 @@ In the chat:
 Build this design as a page and compare it: https://www.figma.com/design/<file>?node-id=1-2
 ```
 
-The panel also has a built-in example (a sign-in page with 5 differences) that needs no Figma account.
+The panel also has a built-in example (a sign-in page with 5 differences) that needs no design account.
 
 ## 支持什么
 
@@ -93,19 +93,20 @@ The panel also has a built-in example (a sign-in page with 5 differences) that n
 | Vue、React、HTML，以及 uni-app、Taro、React Native 的网页版 | 打开网页直接测量，数值准确。用电脑上已有的 Chrome 或 Edge |
 | iOS、安卓、鸿蒙、Flutter、微信小程序 | 用模拟器或真机截图比对，数值是从图上估的 |
 
-设计稿来源：Figma 画板链接，或任何设计软件导出的 PNG。
+设计稿来源：Figma 或 MasterGo 画板链接，或任何设计软件导出的 PNG。
 
 ## 边界（请先看）
 
 - 不承诺 100% 还原。它给出的是在某个宽度下还剩几处差异。
 - 页面有几个宽度，就要各比一次。
 - 只有图片、没有图层的设计稿，能比出颜色和大的间距，字号、圆角这些读不准。
+- 读取 MasterGo 链接，需要团队版的编辑或研发席位，文件要放在团队项目里（草稿箱里的读不到）。没有这些条件时，改用导出的 PNG。
 - Figma 对只读席位每月的读取次数限制很严。MockMend 一个画板最多读 2 次并存在本机；次数用完时，改用导出的 PNG。
 - 只做实现和核对，不做设计。
 
 ## 隐私
 
-设计稿、截图和比对都在本机的 `~/.mockmend/`，不会上传给我们。读设计稿时，本机直接访问 Figma；写代码和修正时，设计内容会发给你自己选用的模型。Figma 访问令牌只存在这台电脑上，在 MockMend 页面里填写，不要发到对话里。插件会发送匿名使用次数，不含文件名、链接和内容。
+设计稿、截图和比对都在本机的 `~/.mockmend/`，不会上传给我们。读设计稿时，本机直接访问 Figma 或 MasterGo；写代码和修正时，设计内容会发给你自己选用的模型。访问令牌只存在这台电脑上，在 MockMend 页面里填写，不要发到对话里。插件会发送匿名使用次数，不含文件名、链接和内容。
 
 ## 免费和 Pro
 

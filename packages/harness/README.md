@@ -1,6 +1,6 @@
 # Figma to Code & Design QA · MockMend (`dsh-figma-to-code-design-qa-mockmend`)
 
-Turn a Figma design into a page, then find and fix every place where the two differ.
+Turn a Figma or MasterGo design into a page, then find and fix every place where the two differ.
 
 - Reads a design from a frame link or an image. What was read stays on this computer, so it does not use up your Figma reads again
 - The model you already use in the chat writes the code, in the language and components of your project

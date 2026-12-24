@@ -4,5 +4,5 @@
     "gifts1912"
   ],
   "name": "figma-to-code-design-qa-mockmend-mcp",
-  "description": "Figma to code & design QA: turn a Figma design to code, run a UI review that compares the page with the design, and fix differences in spacing, size, color and font. Pixel perfect check for Vue, React, HTML and mobile, on your computer."
+  "description": "Figma to code & design QA: turn a Figma or MasterGo design to code, run a UI review against the design, and fix differences in spacing, size, color and font. Pixel perfect check for Vue, React, HTML and mobile, on your computer."
 }

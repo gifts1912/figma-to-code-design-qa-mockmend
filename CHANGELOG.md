@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.3 (2026-12-24)
+
+- Read a MasterGo frame by link, with your own MasterGo access token. It needs an editor or developer seat on a MasterGo team plan, and the file has to be in a team project.
+- When MasterGo gives no full picture of the frame, MockMend draws one from the layers and says so on the page.
+- Fewer false differences: line height that the design does not state, evenly spread rows, dividers and round shapes.
+
 ## 0.1.2 (2026-12-24)
 
 - Install files for Claude Code, Codex, Google Antigravity and other agents that take MCP servers or skills.

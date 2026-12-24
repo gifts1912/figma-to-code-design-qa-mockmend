@@ -1,6 +1,6 @@
 # 设计稿还原度检查与Figma转代码 · MockMend（`dsh-figma-to-code-design-qa-mockmend`）
 
-把 Figma 设计稿做成页面，再逐处核对、改到一致。
+把 Figma 或 MasterGo 设计稿做成页面，再逐处核对、改到一致。
 
 - 读设计稿：给一个画板链接，或一张设计稿图片。读过的存在本机，不重复占用 Figma 的读取次数
 - 写代码：由你在对话里用的模型来写，沿用项目已有的语言和组件

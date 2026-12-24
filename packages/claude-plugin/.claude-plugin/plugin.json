@@ -1,7 +1,7 @@
 {
   "name": "mockmend",
   "displayName": "Design to Code & Design QA · MockMend",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Design to code and design QA: build a page from a design, compare the running page with it, and fix differences in spacing, size, color and font.",
   "author": {
     "name": "Zhiyuan Vision",
