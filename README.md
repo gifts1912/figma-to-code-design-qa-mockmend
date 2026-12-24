@@ -1,6 +1,6 @@
 # Figma to Code & Design QA · MockMend
 
-Figma to code & design QA for DeepSeek Harness, VS Code and Cursor: turn a Figma design to code, run a UI review that compares the running page with the design, and fix the differences until the page matches. The comparison runs on your computer.
+Figma to code & design QA for DeepSeek Harness, VS Code, Cursor, Claude Code, Codex and Google Antigravity: turn a Figma design to code, run a UI review that compares the running page with the design, and fix the differences until the page matches. The comparison runs on your computer.
 
 ![Design and page side by side, with every difference listed](packages/harness/screenshots/02-compare-en.png)
 
@@ -34,7 +34,34 @@ Search for `MockMend` in the Extensions view, or register it from a terminal:
 npx -y figma-to-code-design-qa-mockmend-mcp@latest install --hosts cursor
 ```
 
-VS Code and Cursor need Node.js 24 or newer on the computer.
+### Claude Code and Codex
+
+```bash
+npx -y figma-to-code-design-qa-mockmend-mcp@latest install --hosts claude-code,codex
+```
+
+Restart the agent afterwards.
+
+### Google Antigravity
+
+```bash
+agy plugin install https://github.com/gifts1912/figma-to-code-design-qa-mockmend
+```
+
+### Other agents that take MCP servers
+
+```json
+{
+  "mcpServers": {
+    "mockmend": {
+      "command": "npx",
+      "args": ["-y", "figma-to-code-design-qa-mockmend-mcp@latest", "mcp"]
+    }
+  }
+}
+```
+
+Everything except DeepSeek Harness needs Node.js 24 or newer on the computer.
 
 ## 设计稿还原度检查与Figma转代码 · MockMend
 
@@ -108,7 +135,7 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[AI Chat History & Session Handoff · WarmPass](https://github.com/gifts1912/ai-chat-history-resume-session-handoff-claude-code-codex-cursor-warmpass)** — AI 对话历史续聊与会话迁移 · WarmPass
 
 <details>
-<summary>All 32 plugins · 全部 32 个插件</summary>
+<summary>All 33 plugins · 全部 33 个插件</summary>
 
 - **[i18n Missing Keys & Locale Sync · GlotGrid](https://github.com/gifts1912/GlotGrid)** — 国际化漏翻检查与硬编码扫描 · GlotGrid
 - **[Visual Regression & E2E Testing · ProofStage](https://github.com/gifts1912/ProofStage)** — 视觉回归测试与截图对比 · ProofStage
@@ -136,6 +163,7 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[API Contract Drift & OpenAPI Mock · PactPulse](https://github.com/gifts1912/PactPulse)** — 接口调试与前后端联调 · PactPulse
 - **[AI Refactor & Regression Guard · KeepFix](https://github.com/gifts1912/code-refactoring-regression-guardrail-git-bug-fix-keepfix)** — AI代码重构防回归与Bug修复保护 · KeepFix
 - **[Software Copyright & Source Code · CopyReg](https://github.com/gifts1912/software-copyright-ruanzhu-copyreg)** — 软著申请材料与软著源代码整理 · CopyReg
+- **[Demo Video Maker & Screen Recorder · DemoRedo](https://github.com/gifts1912/product-demo-video-maker-screen-recorder-demoredo)** — 产品演示视频制作与自动录屏 · DemoRedo
 
 </details>
 <!-- related-plugins:end -->

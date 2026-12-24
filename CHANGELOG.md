@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2 (2026-12-24)
+
+- Install files for Claude Code, Codex, Google Antigravity and other agents that take MCP servers or skills.
+- Listed in the MCP Registry.
+- Works where the home folder is read-only, as in some agent sandboxes: designs and comparisons then go to the temporary folder.
+
 ## 0.1.1 (2026-12-23)
 
 - VS Code extension, also for Cursor: the comparison page in a panel, and the MockMend tools in the editor's agent.

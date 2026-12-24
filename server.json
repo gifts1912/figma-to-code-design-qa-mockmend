@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.zhiyuanv/mockmend",
+  "title": "Figma to Code & Design QA · MockMend",
+  "description": "Figma to code and design QA: compare the running page with the design and fix differences.",
+  "version": "0.1.2",
+  "websiteUrl": "https://zhiyuanv.com/mockmend.html",
+  "icons": [
+    {
+      "src": "https://www.zhiyuanv.com/assets/icons/mockmend.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/gifts1912/figma-to-code-design-qa-mockmend",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "figma-to-code-design-qa-mockmend-mcp",
+      "version": "0.1.2",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}

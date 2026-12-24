@@ -1,0 +1,51 @@
+{
+  "name": "mockmend-marketplace",
+  "owner": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "plugins": [
+    {
+      "name": "mockmend",
+      "source": "./packages/claude-plugin",
+      "description": "Design to code and design QA: build a page from a design, compare the running page with it, and fix differences in spacing, size, color and font.",
+      "version": "0.1.2",
+      "author": {
+        "name": "Zhiyuan Vision",
+        "email": "contact@zhiyuanv.com",
+        "url": "https://zhiyuanv.com"
+      },
+      "license": "SEE LICENSE IN LICENSE.md",
+      "category": "development",
+      "homepage": "https://zhiyuanv.com/mockmend.html",
+      "repository": "https://github.com/gifts1912/figma-to-code-design-qa-mockmend",
+      "keywords": [
+        "figma to code",
+        "design qa",
+        "design to code",
+        "pixel perfect",
+        "ui review",
+        "visual regression",
+        "figma",
+        "screenshot to code",
+        "design handoff",
+        "visual diff",
+        "设计稿还原",
+        "设计稿还原度",
+        "Figma转代码",
+        "设计稿转代码",
+        "设计图转代码",
+        "UI走查",
+        "设计走查",
+        "UI还原",
+        "切图",
+        "前端还原度",
+        "vue",
+        "react",
+        "小程序",
+        "mockmend"
+      ]
+    }
+  ],
+  "version": "0.1.2"
+}

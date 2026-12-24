@@ -2,9 +2,9 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "mockmend",
   "displayName": "Figma to Code & Design QA · MockMend",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Figma to code & design QA: turn a Figma design to code, run a UI review that compares the page with the design, and fix differences in spacing, size, color and font. Pixel perfect check for Vue, React, HTML and mobile, on your computer.",
-  "logo": "assets/logo.png",
+  "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Use MockMend in the current workspace",
     "Run MockMend on this project and open the interactive view"
