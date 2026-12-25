@@ -9,6 +9,8 @@ Turn a Figma or MasterGo design into a page, then find and fix every place where
 - Exports a report as one offline web page for designers and clients
 - Mini programs, iOS, Android, HarmonyOS and Flutter apps are compared through screenshots
 
+To open it without a file, click “+” in the right sidebar and pick the **MockMend** card.
+
 ## How to use it
 
 Say "build this page from the design" in the chat and paste the link, or open any file and click the MockMend button above it.
