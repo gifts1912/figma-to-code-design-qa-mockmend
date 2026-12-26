@@ -117,9 +117,9 @@ The panel also has a built-in example (a sign-in page with 5 differences) that n
 | 之后的页面 | 看差异总数和前 3 条 | 全部差异、自动修正、报告 |
 | 一次比对多个页面、多个宽度 | — | 可以 |
 
-Pro 一次付款用一年，到期不自动续费，付款后 7 天内可以全额退款。
+Pro 一次付款用一年，到期不自动续费，
 
-Pro is one payment for one year and does not renew by itself. Full refund within 7 days.
+Pro is one payment for one year and does not renew by itself. 
 
 Product page: https://zhiyuanv.com/mockmend.html
 
