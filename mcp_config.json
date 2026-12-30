@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "figma-to-code-design-qa-mockmend-mcp@0.1.8",
+        "figma-to-code-design-qa-mockmend-mcp@0.1.9",
         "mcp"
       ]
     }
