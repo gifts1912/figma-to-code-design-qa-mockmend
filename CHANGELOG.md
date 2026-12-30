@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.12 — 2026-12-30
+
+改进推荐反馈统计，区分卡片展示位置与实际可见时长，并遵循推荐偏好设置。
+
+Improve recommendation feedback measurement, including which suggestions were visible and for how long. Respect the selected recommendation preference.
+
 ## 0.1.11 - 2026-12-30
 
 - Show the current annual Pro price in mainland China (CNY 49.9). Existing perpetual licenses remain valid.
