@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.11 - 2026-12-30
+
+- Show the current annual Pro price in mainland China (CNY 49.9). Existing perpetual licenses remain valid.
+
 ## 0.1.10 — 2026-12-30
 
 按当前工作场景推荐相关工具，支持服务端更新推荐内容。菜单卡片实际可见后才记录曝光，独立于任务提示的展示频率。
